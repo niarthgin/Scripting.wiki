@@ -16,16 +16,16 @@ Ensure that the app registration has sufficient privileges to read all SharePoin
 
 # To get started, you'll need to fill in a few parameters:
 
-`# SharePoint Online URL`
-`base_site_url = "https://<name>.sharepoint.com"`
+`# SharePoint Online URL
+base_site_url = "https://<name>.sharepoint.com"
 
-`# Output CSV File`
-`csv_file_path = "c:/example/file.csv"`
+# Output CSV File
+csv_file_path = "c:/example/file.csv"
 
-`# Credentials`
-`client_id = "<client_id>"`
-`client_secret = "<client_secret>"`
-`tenant_id = "<tenant_id>"`
+# Credentials
+client_id = "<client_id>"
+client_secret = "<client_secret>"
+tenant_id = "<tenant_id>"`
 
 # Full code:
 

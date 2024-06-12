@@ -1,4 +1,6 @@
-The following Python code enables you to recursively retrieve file metadata from every site within the SharePoint tenant and store the output in a CSV file.
+The following Python code enables you to recursively retrieve file metadata from every site within the SharePoint tenant and store the output in a CSV file. The following metadata will be extracted:
+
+Filename, FileExtension, Path, CreatedDateTime, CreatedBy, LastModifiedDateTime, ModifiedBy, FileSize, SiteURL, SiteName
 
 # To accomplish this, you will need the following libraries:
 

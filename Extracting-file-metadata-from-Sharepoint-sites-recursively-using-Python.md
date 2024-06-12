@@ -28,10 +28,9 @@ client_id = "<client_id>"
 client_secret = "<client_secret>"
 tenant_id = "<tenant_id>"
 ```
-
-```python
 # Full code:
 
+```python
 import requests
 import csv
 import asyncio

@@ -18,7 +18,7 @@ Ensure that the app registration has sufficient privileges to read all SharePoin
 
 ```python
 # SharePoint Online URL
-base_site_url = "https://<name>.sharepoint.com"
+base_site_url = "https://<tenant_name>.sharepoint.com"
 
 # Output CSV File
 csv_file_path = "c:/example/file.csv"
